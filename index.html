@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تذكير الدواء 🤍</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Manifest -->
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-messaging-compat.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hearts-container"></div>
+  <div class="card">
+    <h1>💊 تذكير الدواء</h1>
+    <div class="medicine">دواء سلسبيل  ❤️</div>
+    <div id="loveQuote" class="love-quote"></div>
+    <textarea id="noteInput" placeholder="اكتبي رسالة حلوة مع الدواء... 💌"></textarea>
+    <button id="takeBtn">تم أخذ الدواء</button>
+    <div class="status" id="status"></div>
+    <button id="installBtn" class="install-btn" style="display:none;">📲 تثبيت التطبيق</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
